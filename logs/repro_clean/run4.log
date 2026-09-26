@@ -1,0 +1,36 @@
+
+===== 7/13 GRU hand-sequence model (GPU) (05:28:11) =====
+seats done 10s
+hand tensors done 2000000 16s
+development index 18000000 21s
+evaluation index 12000000 25s
+tensors on gpu 3s
+train pair-hands 640228 pos 45129 5s
+fold 0 AUC=0.5974 18s
+fold 1 AUC=0.5574 29s
+fold 2 AUC=0.6016 39s
+fold 3 AUC=0.5800 52s
+fold 4 AUC=0.6070 62s
+seq PU OOF AUC=0.5867; evidence=0.566 other-pos=0.251 neg=0.205
+development aggregated (173862, 38) 130s
+evaluation aggregated (172878, 38) 166s
+sub 1 done
+sub 2 done
+sub 3 done
+Traceback (most recent call last):
+  File "/home/user/project/kaggle/repro_check/src/seq_hand.py", line 259, in <module>
+    score_eval()
+  File "/home/user/project/kaggle/repro_check/src/seq_hand.py", line 128, in score_eval
+    n_ = Net().to(dev); n_.load_state_dict(sd); n_.eval(); nets.append(n_)
+  File "/home/user/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 2629, in load_state_dict
+    raise RuntimeError(
+RuntimeError: Error(s) in loading state_dict for Net:
+	size mismatch for gru.weight_ih_l0: copying a param with shape torch.Size([288, 40]) from checkpoint, the shape in current model is torch.Size([384, 40]).
+	size mismatch for gru.weight_hh_l0: copying a param with shape torch.Size([288, 96]) from checkpoint, the shape in current model is torch.Size([384, 128]).
+	size mismatch for gru.bias_ih_l0: copying a param with shape torch.Size([288]) from checkpoint, the shape in current model is torch.Size([384]).
+	size mismatch for gru.bias_hh_l0: copying a param with shape torch.Size([288]) from checkpoint, the shape in current model is torch.Size([384]).
+	size mismatch for gru.weight_ih_l0_reverse: copying a param with shape torch.Size([288, 40]) from checkpoint, the shape in current model is torch.Size([384, 40]).
+	size mismatch for gru.weight_hh_l0_reverse: copying a param with shape torch.Size([288, 96]) from checkpoint, the shape in current model is torch.Size([384, 128]).
+	size mismatch for gru.bias_ih_l0_reverse: copying a param with shape torch.Size([288]) from checkpoint, the shape in current model is torch.Size([384]).
+	size mismatch for gru.bias_hh_l0_reverse: copying a param with shape torch.Size([288]) from checkpoint, the shape in current model is torch.Size([384]).
+	size mismatch for head.0.weight: copying a param with shape torch.Size([128, 416]) from checkpoint, the shape in current model is torch.Size([128, 544]).

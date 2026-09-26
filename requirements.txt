@@ -1,0 +1,16 @@
+# Versions used to produce the selected submission v47 (Python 3.10.12,
+# Ubuntu 22.04 under WSL2, 20 GB RAM, 8 CPU threads, NVIDIA RTX 5080).
+polars==1.35.2
+pandas==2.3.3
+numpy==2.2.6
+pyarrow==25.0.1
+lightgbm==4.7.0
+scikit-learn==1.7.2
+treys==0.1.8
+matplotlib==3.10.7   # eda/make_figures.py only; not used by the pipeline
+
+# CUDA build, installed separately; needed only by steps 7 and 12 (seq_hand.py,
+# seq_evidence.py). Without a GPU those steps are skipped, the evidence rankers
+# lose the s_seq* and s_gru columns, and the output differs from the selected file:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1+cu128

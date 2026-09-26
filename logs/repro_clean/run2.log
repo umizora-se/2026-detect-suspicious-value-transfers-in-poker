@@ -1,0 +1,39 @@
+
+===== 6/13 hand-level PU model (shipped variant) + per-pair aggregates (05:01:09) =====
+dev pairs 173862 0s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 653087 pos hands 63726 train pairs 6027 7s
+hand PU OOF AUC=0.5988; evidence hands mean score=0.681, other positive-pair hands=0.276, negative hands=0.212
+  family model coordinated_isolation: OOF AUC=0.5943 71s
+  family model directed_transfer: OOF AUC=0.5851 107s
+  family model soft_play: OOF AUC=0.6739 144s
+development aggregated 300s
+done 399s
+dev pairs 173834 0s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 429967 pos hands 42203 train pairs 6027 5s
+hand PU OOF AUC=0.5922; evidence hands mean score=0.671, other positive-pair hands=0.275, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5932 50s
+  family model directed_transfer: OOF AUC=0.5729 76s
+  family model soft_play: OOF AUC=0.6684 102s
+development aggregated 206s
+done (subsample) 206s
+dev pairs 173789 0s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 328331 pos hands 31972 train pairs 6027 4s
+hand PU OOF AUC=0.6006; evidence hands mean score=0.664, other positive-pair hands=0.275, negative hands=0.209
+  family model coordinated_isolation: OOF AUC=0.5823 41s
+  family model directed_transfer: OOF AUC=0.5932 62s
+  family model soft_play: OOF AUC=0.6669 81s
+development aggregated 167s
+done (subsample) 167s
+dev pairs 173851 0s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 520336 pos hands 50998 train pairs 6027 6s
+hand PU OOF AUC=0.6012; evidence hands mean score=0.677, other positive-pair hands=0.276, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5957 62s
+  family model directed_transfer: OOF AUC=0.5951 94s
+  family model soft_play: OOF AUC=0.6652 124s
+development aggregated 248s
+done (subsample) 248s
+resume_from_6.sh: line 23: 53076 Killed                  HPU_PSEUDO=0.3 python3 -u hand_pu.py --score-eval

@@ -1,0 +1,219 @@
+
+===== 9/13 per-pair aggregates of the evidence-ranker hand scores (05:52:18) =====
+positive-pair OOF done 45129 13s
+  development chunk 0-50 25s
+  development chunk 50-100 37s
+  development chunk 100-150 48s
+  development chunk 150-200 59s
+  development chunk 200-250 72s
+  development chunk 250-300 83s
+  development chunk 300-350 95s
+  development chunk 350-400 106s
+development aggregated (173862, 30) 106s
+  evaluation chunk 0-50 114s
+  evaluation chunk 50-100 122s
+  evaluation chunk 100-150 130s
+  evaluation chunk 150-200 138s
+  evaluation chunk 200-250 145s
+  evaluation chunk 250-300 153s
+  evaluation chunk 300-350 160s
+  evaluation chunk 350-400 169s
+evaluation aggregated (172878, 30) 169s
+done 169s
+
+===== 10/13 pair feature list and development out-of-fold risk (05:55:08) =====
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+497 features
+[seat-only] {'AP_all': 0.2579, 'AUC_all': 0.9311, 'AP_vs_hardneg': 0.8081, 'AP_coor': 0.0036, 'AP_dire': 0.3669, 'AP_soft': 0.1035, 'pos_in_top300': 121, 'pos_in_top1000': 158}
+[all feats] {'AP_all': 0.7132, 'AUC_all': 0.9968, 'AP_vs_hardneg': 0.9967, 'AP_coor': 0.361, 'AP_dire': 0.4717, 'AP_soft': 0.5379, 'pos_in_top300': 216, 'pos_in_top1000': 367}
+argmax_vcall_frac                  740.0
+hpu_max                            628.0
+log_shared                         624.0
+polA_surprise_gap_winner           611.0
+hpu_std                            594.0
+polA_surprise_while_partner_min    587.0
+hpu_r80                            574.0
+dev_one_r                          514.0
+pol_dev_passive_vs_partner_min     513.0
+hu_pot_start                       493.0
+weak_aggr_me_winner                459.0
+argmax_transfer_frac               457.0
+pol_surprise_per_act_min           456.0
+polA_surp_aggr_gap_loser           427.0
+hpu_top10                          422.0
+hpu_n80                            415.0
+one_fold_r                         387.0
+imb                                380.0
+hs_soft_play_max                   379.0
+sd_loser_chen_gap                  379.0
+early_late_ratio                   369.0
+polA_surprise_gap_min              367.0
+vo_strong_fold_max                 364.0
+best_rate_diff                     362.0
+vpip_a_only_r                      362.0
+follow_diff_min                    355.0
+vpip_b_only_r                      349.0
+hpu_r50                            348.0
+first_aggr_imb                     336.0
+vo_call_min                        328.0
+dtype: float64
+family accuracy on positives (OOF): 0.9946
+col_0                  coordinated_isolation  directed_transfer  soft_play
+behavior_family                                                           
+coordinated_isolation                     92                  0          0
+directed_transfer                          0                146          2
+soft_play                                  0                  0        132
+BehaviorMAP (dev candidates, predicted family for all pairs): 0.7193
+done 44.29644274711609
+
+===== 11/13 partner-informed policy -> v30 member (05:55:53) =====
+action table 18609028 18s
+action table 18609028 24s
+training rows 6000000 31s
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 0: n=3413905 trees=191/264  holdout logloss P0=0.5162  P1=0.5152  mean llr=0.0010
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 3: n=737235 trees=150/139  holdout logloss P0=0.3916  P1=0.3865  mean llr=0.0051
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 4: n=415140 trees=129/145  holdout logloss P0=0.4326  P1=0.4305  mean llr=0.0021
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 5: n=233610 trees=118/119  holdout logloss P0=0.6711  P1=0.6705  mean llr=0.0006
+bucket 0: 9314820 rows  mean llr=0.0019  193s
+bucket 1: 9313035 rows  mean llr=0.0019  266s
+bucket 2: 9284555 rows  mean llr=0.0018  340s
+bucket 3: 9296615 rows  mean llr=0.0020  415s
+bucket 4: 9362265 rows  mean llr=0.0019  490s
+bucket 5: 9310880 rows  mean llr=0.0020  564s
+bucket 6: 9302040 rows  mean llr=0.0019  638s
+bucket 7: 9261850 rows  mean llr=0.0020  712s
+bucket 8: 9291005 rows  mean llr=0.0019  788s
+bucket 9: 9308075 rows  mean llr=0.0019  864s
+build done (93045140, 15) 875s
+hand table (30000000, 24) 41s
+dev pairs 173862 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 653087 pos hands 63726 train pairs 6027 18s
+hand PU OOF AUC=0.5984; evidence hands mean score=0.682, other positive-pair hands=0.275, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5925 93s
+  family model directed_transfer: OOF AUC=0.5843 135s
+  family model soft_play: OOF AUC=0.6741 176s
+development aggregated 355s
+done 473s
+dev pairs 173834 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 429967 pos hands 42203 train pairs 6027 15s
+hand PU OOF AUC=0.5927; evidence hands mean score=0.672, other positive-pair hands=0.274, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5905 69s
+  family model directed_transfer: OOF AUC=0.5735 98s
+  family model soft_play: OOF AUC=0.6677 126s
+development aggregated 249s
+done (subsample) 249s
+dev pairs 173789 1s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 328331 pos hands 31972 train pairs 6027 15s
+hand PU OOF AUC=0.5989; evidence hands mean score=0.666, other positive-pair hands=0.273, negative hands=0.209
+  family model coordinated_isolation: OOF AUC=0.5788 59s
+  family model directed_transfer: OOF AUC=0.5913 83s
+  family model soft_play: OOF AUC=0.6651 105s
+development aggregated 204s
+done (subsample) 204s
+dev pairs 173851 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 520336 pos hands 50998 train pairs 6027 18s
+hand PU OOF AUC=0.6001; evidence hands mean score=0.678, other positive-pair hands=0.275, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5956 80s
+  family model directed_transfer: OOF AUC=0.5937 113s
+  family model soft_play: OOF AUC=0.6652 147s
+development aggregated 291s
+done (subsample) 291s
+  eval chunk 0-50: 1500000 rows 14s
+  eval chunk 50-100: 1500000 rows 29s
+  eval chunk 100-150: 1500000 rows 43s
+  eval chunk 150-200: 1500000 rows 57s
+  eval chunk 200-250: 1500000 rows 70s
+  eval chunk 250-300: 1500000 rows 85s
+  eval chunk 300-350: 1500000 rows 99s
+  eval chunk 350-400: 1500000 rows 112s
+eval hands scored 12000000 113s
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+497 features
+[seat-only] {'AP_all': 0.2579, 'AUC_all': 0.9311, 'AP_vs_hardneg': 0.8081, 'AP_coor': 0.0036, 'AP_dire': 0.3669, 'AP_soft': 0.1035, 'pos_in_top300': 121, 'pos_in_top1000': 158}
+[all feats] {'AP_all': 0.7167, 'AUC_all': 0.9967, 'AP_vs_hardneg': 0.9965, 'AP_coor': 0.3612, 'AP_dire': 0.4726, 'AP_soft': 0.5488, 'pos_in_top300': 217, 'pos_in_top1000': 367}
+argmax_vcall_frac                  753.0
+hpu_std                            657.0
+polA_surprise_gap_winner           632.0
+log_shared                         615.0
+polA_surprise_while_partner_min    559.0
+hpu_max                            549.0
+dev_one_r                          515.0
+pol_dev_passive_vs_partner_min     504.0
+hu_pot_start                       481.0
+hpu_r80                            473.0
+pol_surprise_per_act_min           465.0
+weak_aggr_me_winner                465.0
+argmax_transfer_frac               461.0
+polA_surp_aggr_gap_loser           447.0
+hpu_r50                            423.0
+one_fold_r                         403.0
+hpu_top5                           402.0
+vpip_b_only_r                      393.0
+sd_loser_chen_gap                  387.0
+polA_surprise_gap_min              381.0
+vo_strong_fold_max                 380.0
+hpu_top10                          379.0
+imb                                378.0
+hpu_n80                            378.0
+vo_call_min                        373.0
+follow_diff_min                    372.0
+hs_soft_play_max                   371.0
+early_late_ratio                   367.0
+best_rate_diff                     365.0
+fold_better_loser                  351.0
+dtype: float64
+family accuracy on positives (OOF): 0.9973
+col_0                  coordinated_isolation  directed_transfer  soft_play
+behavior_family                                                           
+coordinated_isolation                     92                  0          0
+directed_transfer                          0                147          1
+soft_play                                  0                  0        132
+BehaviorMAP (dev candidates, predicted family for all pairs): 0.7221
+done 46.92312026023865
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+stage-2: pseudo-positive suspects: 167
+Traceback (most recent call last):
+  File "/home/user/project/kaggle/repro_check/src/make_submission.py", line 334, in <module>
+    main(do_evidence="--no-evidence" not in sys.argv)
+  File "/home/user/project/kaggle/repro_check/src/make_submission.py", line 180, in main
+    models, fam_model = fit_final(df, feats)
+  File "/home/user/project/kaggle/repro_check/src/make_submission.py", line 61, in fit_final
+    sub = sub.merge(pl.read_parquet(WORK / f"handscore_development{sfx}.parquet").to_pandas(), on=["pid_a", "pid_b"], how="left")
+  File "/home/user/.local/lib/python3.10/site-packages/polars/_utils/deprecation.py", line 128, in wrapper
+    return function(*args, **kwargs)
+  File "/home/user/.local/lib/python3.10/site-packages/polars/_utils/deprecation.py", line 128, in wrapper
+    return function(*args, **kwargs)
+  File "/home/user/.local/lib/python3.10/site-packages/polars/io/parquet/functions.py", line 289, in read_parquet
+    return lf.collect()
+  File "/home/user/.local/lib/python3.10/site-packages/polars/_utils/deprecation.py", line 97, in wrapper
+    return function(*args, **kwargs)
+  File "/home/user/.local/lib/python3.10/site-packages/polars/lazyframe/opt_flags.py", line 328, in wrapper
+    return function(*args, **kwargs)
+  File "/home/user/.local/lib/python3.10/site-packages/polars/lazyframe/frame.py", line 2422, in collect
+    return wrap_df(ldf.collect(engine, callback))
+FileNotFoundError: No such file or directory (os error 2): /home/user/project/kaggle/repro_check/work/handscore_development_sub1.parquet
+
+This error occurred with the following context stack:
+	[1] 'parquet scan'
+	[2] 'sink'
+

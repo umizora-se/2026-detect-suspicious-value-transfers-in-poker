@@ -1,0 +1,321 @@
+
+===== 11/13 partner-informed policy -> v30 member (06:39:12) =====
+action table 18609028 17s
+action table 18609028 24s
+training rows 6000000 32s
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 0: n=3413905 trees=191/264  holdout logloss P0=0.5162  P1=0.5152  mean llr=0.0010
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 3: n=737235 trees=150/139  holdout logloss P0=0.3916  P1=0.3865  mean llr=0.0051
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 4: n=415140 trees=129/145  holdout logloss P0=0.4326  P1=0.4305  mean llr=0.0021
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+/home/user/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+street 5: n=233610 trees=118/119  holdout logloss P0=0.6711  P1=0.6705  mean llr=0.0006
+bucket 0: 9314820 rows  mean llr=0.0019  193s
+bucket 1: 9313035 rows  mean llr=0.0019  266s
+bucket 2: 9284555 rows  mean llr=0.0018  338s
+bucket 3: 9296615 rows  mean llr=0.0020  410s
+bucket 4: 9362265 rows  mean llr=0.0019  482s
+bucket 5: 9310880 rows  mean llr=0.0020  555s
+bucket 6: 9302040 rows  mean llr=0.0019  627s
+bucket 7: 9261850 rows  mean llr=0.0020  699s
+bucket 8: 9291005 rows  mean llr=0.0019  771s
+bucket 9: 9308075 rows  mean llr=0.0019  844s
+build done (93045140, 15) 856s
+hand table (30000000, 24) 39s
+dev pairs 173862 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 653087 pos hands 63726 train pairs 6027 18s
+hand PU OOF AUC=0.5983; evidence hands mean score=0.682, other positive-pair hands=0.275, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5920 91s
+  family model directed_transfer: OOF AUC=0.5848 132s
+  family model soft_play: OOF AUC=0.6742 173s
+development aggregated 352s
+done 470s
+dev pairs 173834 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 429967 pos hands 42203 train pairs 6027 15s
+hand PU OOF AUC=0.5932; evidence hands mean score=0.672, other positive-pair hands=0.274, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5902 68s
+  family model directed_transfer: OOF AUC=0.5742 96s
+  family model soft_play: OOF AUC=0.6679 124s
+development aggregated 247s
+done (subsample) 247s
+dev pairs 173789 1s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 328331 pos hands 31972 train pairs 6027 15s
+hand PU OOF AUC=0.5989; evidence hands mean score=0.666, other positive-pair hands=0.273, negative hands=0.209
+  family model coordinated_isolation: OOF AUC=0.5788 57s
+  family model directed_transfer: OOF AUC=0.5913 81s
+  family model soft_play: OOF AUC=0.6651 103s
+development aggregated 203s
+done (subsample) 203s
+dev pairs 173851 2s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 520336 pos hands 50998 train pairs 6027 18s
+hand PU OOF AUC=0.5999; evidence hands mean score=0.679, other positive-pair hands=0.275, negative hands=0.211
+  family model coordinated_isolation: OOF AUC=0.5955 80s
+  family model directed_transfer: OOF AUC=0.5939 113s
+  family model soft_play: OOF AUC=0.6653 146s
+development aggregated 292s
+done (subsample) 292s
+  eval chunk 0-50: 1500000 rows 14s
+  eval chunk 50-100: 1500000 rows 29s
+  eval chunk 100-150: 1500000 rows 42s
+  eval chunk 150-200: 1500000 rows 57s
+  eval chunk 200-250: 1500000 rows 70s
+  eval chunk 250-300: 1500000 rows 84s
+  eval chunk 300-350: 1500000 rows 99s
+  eval chunk 350-400: 1500000 rows 112s
+eval hands scored 12000000 113s
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+497 features
+[seat-only] {'AP_all': 0.2579, 'AUC_all': 0.9311, 'AP_vs_hardneg': 0.8081, 'AP_coor': 0.0036, 'AP_dire': 0.3669, 'AP_soft': 0.1035, 'pos_in_top300': 121, 'pos_in_top1000': 158}
+[all feats] {'AP_all': 0.7139, 'AUC_all': 0.9968, 'AP_vs_hardneg': 0.9967, 'AP_coor': 0.3624, 'AP_dire': 0.4708, 'AP_soft': 0.541, 'pos_in_top300': 215, 'pos_in_top1000': 367}
+argmax_vcall_frac                  736.0
+hpu_std                            684.0
+log_shared                         644.0
+polA_surprise_gap_winner           613.0
+polA_surprise_while_partner_min    576.0
+hpu_max                            543.0
+dev_one_r                          496.0
+pol_dev_passive_vs_partner_min     493.0
+hu_pot_start                       491.0
+pol_surprise_per_act_min           471.0
+weak_aggr_me_winner                469.0
+argmax_transfer_frac               456.0
+polA_surp_aggr_gap_loser           425.0
+one_fold_r                         422.0
+hpu_n80                            415.0
+hpu_r50                            413.0
+hpu_top10                          410.0
+imb                                404.0
+vo_call_min                        398.0
+hpu_r80                            396.0
+sd_loser_chen_gap                  392.0
+vo_strong_fold_max                 382.0
+pol_dev_passive_vs_other_max       364.0
+hs_soft_play_max                   364.0
+vpip_b_only_r                      359.0
+best_rate_diff                     354.0
+hpu_top5                           350.0
+loser_minus_winner_dev             346.0
+early_late_ratio                   346.0
+polA_surprise_gap_min              346.0
+dtype: float64
+family accuracy on positives (OOF): 0.9973
+col_0                  coordinated_isolation  directed_transfer  soft_play
+behavior_family                                                           
+coordinated_isolation                     92                  0          0
+directed_transfer                          0                147          1
+soft_play                                  0                  0        132
+BehaviorMAP (dev candidates, predicted family for all pairs): 0.7164
+done 46.30729603767395
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+stage-2: pseudo-positive suspects: 167
+augmentation _sub1 (136863, 504)
+augmentation _sub2 (113045, 504)
+augmentation _sub3 (148410, 504)
+ovr coordinated_isolation 519
+ovr directed_transfer 817
+ovr soft_play 713
+ovr blend: corr(global, ovr)=0.988
+eval risk quantiles [0.4976 0.8839 0.9892 0.9989] n>0.5: 55957 1144s
+{'none': 111654, 'directed_transfer': 375, 'soft_play': 259, 'coordinated_isolation': 252}
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 0-50: 1164594 pair-hands  1170s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 50-100: 1226398 pair-hands  1197s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 100-150: 1223384 pair-hands  1222s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 150-200: 1214904 pair-hands  1246s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 200-250: 1219121 pair-hands  1272s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 250-300: 1187557 pair-hands  1297s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 300-350: 1189143 pair-hands  1322s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 350-400: 1226719 pair-hands  1346s
+evidence rows 562700 1347s
+submission checks passed
+wrote /home/user/project/kaggle/repro_check/work/submission.csv (112540, 8) 1348s
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+497 features
+[seat-only] {'AP_all': 0.2579, 'AUC_all': 0.9311, 'AP_vs_hardneg': 0.8081, 'AP_coor': 0.0036, 'AP_dire': 0.3669, 'AP_soft': 0.1035, 'pos_in_top300': 121, 'pos_in_top1000': 158}
+[all feats] {'AP_all': 0.7167, 'AUC_all': 0.9967, 'AP_vs_hardneg': 0.9965, 'AP_coor': 0.3612, 'AP_dire': 0.4726, 'AP_soft': 0.5488, 'pos_in_top300': 217, 'pos_in_top1000': 367}
+argmax_vcall_frac                  753.0
+hpu_std                            657.0
+polA_surprise_gap_winner           632.0
+log_shared                         615.0
+polA_surprise_while_partner_min    559.0
+hpu_max                            549.0
+dev_one_r                          515.0
+pol_dev_passive_vs_partner_min     504.0
+hu_pot_start                       481.0
+hpu_r80                            473.0
+pol_surprise_per_act_min           465.0
+weak_aggr_me_winner                465.0
+argmax_transfer_frac               461.0
+polA_surp_aggr_gap_loser           447.0
+hpu_r50                            423.0
+one_fold_r                         403.0
+hpu_top5                           402.0
+vpip_b_only_r                      393.0
+sd_loser_chen_gap                  387.0
+polA_surprise_gap_min              381.0
+vo_strong_fold_max                 380.0
+hpu_top10                          379.0
+imb                                378.0
+hpu_n80                            378.0
+vo_call_min                        373.0
+follow_diff_min                    372.0
+hs_soft_play_max                   371.0
+early_late_ratio                   367.0
+best_rate_diff                     365.0
+fold_better_loser                  351.0
+dtype: float64
+family accuracy on positives (OOF): 0.9973
+col_0                  coordinated_isolation  directed_transfer  soft_play
+behavior_family                                                           
+coordinated_isolation                     92                  0          0
+directed_transfer                          0                147          1
+soft_play                                  0                  0        132
+BehaviorMAP (dev candidates, predicted family for all pairs): 0.7221
+done 43.644723653793335
+
+===== 12/13 GRU evidence model (GPU) (07:40:23) =====
+positive pair-hands 45129 evidence 1817 5s
+fold 0 done 26s
+fold 1 done 43s
+fold 2 done 63s
+fold 3 done 80s
+fold 4 done 99s
+GRU evidence MAP@5=0.4319
+   coordinated_isolation: MAP@5=0.3786
+   directed_transfer: MAP@5=0.4352
+   soft_play: MAP@5=0.4655
+eval scored 9651820 317s
+
+===== 13/13 evidence rankers with v47's seed sets, then the submission (07:45:42) =====
+dev positive pair-hands (45129, 120) evidence rows 1817 2s
+hand ranker OOF AUC=0.9694  MAP@5=0.5444
+   coordinated_isolation: MAP@5=0.4314
+   directed_transfer: MAP@5=0.5506
+   soft_play: MAP@5=0.6162
+pos_frac                  2084.0
+polA_aggr                 1857.0
+pol_passive_vs_partner    1703.0
+polA_passive              1440.0
+hr_gap_abs                1327.0
+stack_min                 1317.0
+winner_hr                 1064.0
+polA_surprise             1054.0
+hu_pot_start               972.0
+polA_call                  970.0
+winner_chen                954.0
+pol_vs_partner             925.0
+pol_vs_other               865.0
+o_n                        802.0
+loser_hr                   779.0
+dtype: float64
+family-specific rankers: MAP@5=0.6302
+   coordinated_isolation: MAP@5=0.5568
+   directed_transfer: MAP@5=0.6339
+   soft_play: MAP@5=0.6770
+ranker extra score features: ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru']
+lambdarank family-specific: MAP@5=0.6627
+two-stage (shortlist 12 + pair-consensus features): MAP@5=0.6832
+done 44.97741770744324
+{'unlabeled': 155812, 'hardneg': 1488, 'pos': 372} labelled pairs missing from candidates: 0
+stage-2: pseudo-positive suspects: 167
+augmentation _sub1 (136863, 504)
+augmentation _sub2 (113045, 504)
+augmentation _sub3 (148410, 504)
+ovr coordinated_isolation 519
+ovr directed_transfer 817
+ovr soft_play 713
+ovr blend: corr(global, ovr)=0.987
+other_coordination rule: ratio<0.2, risk_prob>=0.3 -> 14 pairs; ratio quantiles among risk_prob>=0.3: [0.403 1.    1.   ]
+eval risk quantiles [0.497  0.8849 0.9891 0.999 ] n>0.5: 55895 1142s
+{'none': 111655, 'directed_transfer': 368, 'soft_play': 259, 'coordinated_isolation': 244, 'other_coordination': 14}
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 0-50: 1164594 pair-hands  1170s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 50-100: 1226398 pair-hands  1198s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 100-150: 1223384 pair-hands  1227s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 150-200: 1214904 pair-hands  1255s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 200-250: 1219121 pair-hands  1281s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 250-300: 1187557 pair-hands  1309s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 300-350: 1189143 pair-hands  1336s
+evidence: extra score feats ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft', 's_gru'] null rate 0.0
+evidence: second-stage re-ranking applied to the top 12
+evidence: blended extra_trees stage-1 rankers with weight 0.5
+evidence chunk 350-400: 1226719 pair-hands  1364s
+evidence rows 562700 1365s
+submission checks passed
+wrote /home/user/project/kaggle/repro_check/work/submission.csv (112540, 8) 1366s
+assembled ../work/submission_v47.csv | flagged other: 14 | family extended: 618 | {'none': 111037, 'directed_transfer': 675, 'soft_play': 459, 'coordinated_isolation': 355, 'other_coordination': 14}
+
+===== validation (08:09:16) =====
+
+=== ../work/submission_v47.csv
+  [OK] columns identical to sample_submission.csv (names and order) ['pair_id', 'risk_score', 'predicted_behavior', 'evidence_hand_1', 'evidence_hand_2', 'evidence_hand_3', 'evidence_hand_4', 'evidence_hand_5']
+  [OK] one row per pair_id in evaluation_pairs.csv, none missing/extra/duplicated rows=112540
+  [OK] no empty cells anywhere 
+  [OK] risk_score numeric within [0, 1] min=0.000013 max=0.999998
+  [OK] predicted_behavior in the allowed set {'none': 111037, 'directed_transfer': 675, 'soft_play': 459, 'coordinated_isolation': 355, 'other_coordination': 14}
+  [OK] no hand repeated within a row 
+  [OK] NO_EVIDENCE only after the submitted hands rows with <5 hands: 0
+  [OK] every submitted hand exists and is an evaluation-period hand hands cited=562700
+  [OK] every submitted hand contains BOTH players of the pair violations=0
+  RESULT: ALL CHECKS PASSED
+a8a17ba1a8e2d3b82fc86eebe0db5e0eacdead0229939ff4fdbef56d28e87510  ../work/submission_v47.csv

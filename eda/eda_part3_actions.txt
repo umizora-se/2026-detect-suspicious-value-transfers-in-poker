@@ -1,0 +1,129 @@
+actions (18609028, 11) 1.8822052478790283
+### ACTIONS
+action
+fold      9652383
+call      2970783
+raise     2468102
+check     1837361
+bet       1504771
+all_in     175628
+Name: count, dtype: int64
+street
+preflop    13228162
+flop        2852419
+turn        1614275
+river        914172
+Name: count, dtype: int64
+street   flop  preflop  river   turn
+action                              
+all_in  0.005    0.003  0.080  0.030
+bet     0.256      NaN  0.319  0.300
+call    0.124    0.164  0.186  0.173
+check   0.363    0.014  0.213  0.262
+fold    0.226    0.649  0.144  0.181
+raise   0.026    0.170  0.059  0.053
+                     count        mean         std  min    25%    50%    75%     max
+action_no       18609028.0    4.779224    3.699447  0.0    2.0    4.0    7.0    32.0
+amount          18609028.0   11.822207   46.562579  0.0    0.0    0.0    6.0  2262.0
+amount_to       18609028.0   14.423922   54.921888  0.0    0.0    2.0    9.0  2500.0
+pot_before      18609028.0   41.297633  130.147606  3.0    6.0   13.0   27.0  7105.0
+stack_before    18609028.0  409.167325  331.066225  1.0  200.0  308.0  466.0  2500.0
+to_call         18609028.0   10.875148   32.389972  0.0    2.0    4.0    9.0  1805.0
+players_active  18609028.0    3.640786    1.423843  2.0    2.0    3.0    5.0     6.0
+actions per hand: count    2.000000e+06
+mean     9.304514e+00
+std      3.415735e+00
+min      5.000000e+00
+25%      6.000000e+00
+50%      9.000000e+00
+75%      1.200000e+01
+max      3.300000e+01
+dtype: float64
+amount by action:             count        mean         std  min   25%    50%    75%     max
+action                                                                    
+all_in   175628.0  181.132308  193.785589  1.0  63.0  128.0  225.0  2262.0
+bet     1504771.0   37.043635   58.552210  2.0  10.0   18.0   40.0  1722.0
+call    2970783.0   19.801543   46.370874  1.0   3.0    6.0   16.0  1795.0
+check   1837361.0    0.000000    0.000000  0.0   0.0    0.0    0.0     0.0
+fold    9652383.0    0.000000    0.000000  0.0   0.0    0.0    0.0     0.0
+raise   2468102.0   29.828427   74.276819  2.0   5.0   10.0   22.0  2191.0
+merged (2081459, 20) 22.564685821533203
+
+### Partner-facing action mix (facing a bet, to_call>0) by label
+label 0
+action          all_in   call   fold  raise
+row_0                                      
+facing_other     0.015  0.235  0.655  0.095
+facing_partner   0.015  0.236  0.653  0.095
+unknown          0.003  0.132  0.637  0.227
+label 1
+action          all_in   call   fold  raise
+row_0                                      
+facing_other     0.020  0.274  0.591  0.116
+facing_partner   0.032  0.396  0.468  0.105
+unknown          0.006  0.202  0.547  0.245
+
+### by behavior_family, facing partner
+action                 all_in   call   fold  raise
+behavior_family                                   
+coordinated_isolation   0.017  0.183  0.579  0.222
+directed_transfer       0.048  0.523  0.358  0.070
+none                    0.015  0.236  0.653  0.095
+soft_play               0.012  0.382  0.579  0.027
+
+### evidence vs non-evidence hands (positive pairs), facing partner action mix
+action  all_in   call   fold  raise
+is_ev                              
+False    0.033  0.370  0.491  0.106
+True     0.023  0.517  0.360  0.100
+
+### bet/raise size relative to pot: by label & whether partner still active
+                       count      mean       std       min       25%       50%       75%       max
+label partner_alive                                                                               
+0     False          61927.0  1.000134  0.467575  0.002611  0.663415  0.900000  1.333333  2.935484
+      True           52944.0  1.256295  0.469533  0.004651  0.818182  1.333333  1.666667  3.000000
+1     False          14932.0  0.981716  0.460976  0.005085  0.625000  0.880000  1.333333  2.535135
+      True           20947.0  1.233561  0.488579  0.004673  0.800000  1.320896  1.666667  4.185185
+behavior_family        partner_alive
+coordinated_isolation  False            0.818182
+                       True             1.333333
+directed_transfer      False            0.983607
+                       True             1.333333
+none                   False            0.900000
+                       True             1.333333
+soft_play              False            0.840000
+                       True             1.000000
+Name: size_pot, dtype: float64
+
+### hands reaching heads-up between partners, rate by label: {0: 0.0344, 1: 0.0717}
+{'coordinated_isolation': 0.0478, 'directed_transfer': 0.0989, 'none': 0.0344, 'soft_play': 0.0574}
+in evidence hands: {False: 0.0553, True: 0.4772}
+
+### action mix when heads-up AB, by family
+action                 all_in    bet   call  check   fold  raise
+behavior_family                                                 
+coordinated_isolation   0.026  0.224  0.189  0.306  0.168  0.087
+directed_transfer       0.092  0.305  0.281  0.153  0.106  0.063
+none                    0.024  0.245  0.191  0.270  0.170  0.100
+soft_play               0.004  0.133  0.146  0.595  0.088  0.034
+
+### preflop A/B action mix by family (all actions)
+action                 all_in   call  check   fold  raise
+behavior_family                                          
+coordinated_isolation   0.005  0.140  0.011  0.595  0.248
+directed_transfer       0.005  0.198  0.011  0.573  0.212
+none                    0.003  0.156  0.015  0.657  0.169
+soft_play               0.002  0.330  0.020  0.534  0.115
+
+### all-in-ish: amount==stack_before rate by family/who facing partner
+behavior_family        facing_partner
+coordinated_isolation  False             0.0122
+                       True              0.0170
+directed_transfer      False             0.0187
+                       True              0.0479
+none                   False             0.0085
+                       True              0.0140
+soft_play              False             0.0090
+                       True              0.0092
+Name: allin, dtype: float64
+done 34.39846634864807

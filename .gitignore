@@ -1,0 +1,37 @@
+# competition data: redistribute nothing, download it from Kaggle (see REPRODUCE.md)
+data/
+
+# pipeline intermediates (~19 GB). Two artefacts are tracked explicitly; see the negations below.
+# submission_v45.csv (the second selected entry) is NOT tracked -- REPRODUCE.md carries its sha256,
+# which is what a reviewer checks; shipping a second 13 MB copy of evaluation hand ids adds nothing.
+work/*
+!work/dev_oof_v26.parquet
+!work/submission_v47.csv
+
+# run logs: only the clean-room verification is kept
+logs/*
+!logs/repro_clean/
+
+# exploratory-analysis intermediates (382 MB of parquet); the text record and the
+# figures that EDA_REPORT.md embeds are kept
+eda/*
+!eda/*.txt
+!eda/figs/
+eda/figs/*
+!eda/figs/*.png
+
+# local scratch
+.venv/
+__pycache__/
+*.pyc
+nohup.out
+
+# CatBoost training artefacts from an experiment
+src/catboost_info/
+
+# Japanese working documents: personal copies, not part of the published repo
+*.ja.md
+docs/V47.ja.md
+NOTES.md
+DIAGNOSIS_0916.md
+docs/archive/

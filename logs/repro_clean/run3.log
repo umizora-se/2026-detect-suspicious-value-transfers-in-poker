@@ -1,0 +1,47 @@
+
+===== 6/13 evaluation hand scores (chunked) (05:22:08) =====
+  eval chunk 0-50: 1500000 rows 12s
+  eval chunk 50-100: 1500000 rows 23s
+  eval chunk 100-150: 1500000 rows 36s
+  eval chunk 150-200: 1500000 rows 48s
+  eval chunk 200-250: 1500000 rows 59s
+  eval chunk 250-300: 1500000 rows 72s
+  eval chunk 300-350: 1500000 rows 83s
+  eval chunk 350-400: 1500000 rows 95s
+eval hands scored 12000000 96s
+
+===== 7/13 GRU hand-sequence model (GPU) (05:23:46) =====
+
+===== 8/13 evidence rankers, first pass (05:23:46) =====
+dev positive pair-hands (45129, 120) evidence rows 1817 2s
+hand ranker OOF AUC=0.9694  MAP@5=0.5444
+   coordinated_isolation: MAP@5=0.4314
+   directed_transfer: MAP@5=0.5506
+   soft_play: MAP@5=0.6162
+pos_frac                  2084.0
+polA_aggr                 1857.0
+pol_passive_vs_partner    1703.0
+polA_passive              1440.0
+hr_gap_abs                1327.0
+stack_min                 1317.0
+winner_hr                 1064.0
+polA_surprise             1054.0
+hu_pot_start               972.0
+polA_call                  970.0
+winner_chen                954.0
+pol_vs_partner             925.0
+pol_vs_other               865.0
+o_n                        802.0
+loser_hr                   779.0
+dtype: float64
+family-specific rankers: MAP@5=0.6302
+   coordinated_isolation: MAP@5=0.5568
+   directed_transfer: MAP@5=0.6339
+   soft_play: MAP@5=0.6770
+ranker extra score features: ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft']
+lambdarank family-specific: MAP@5=0.6412
+two-stage (shortlist 12 + pair-consensus features): MAP@5=0.6593
+done 38.456955909729004
+
+===== 9/13 per-pair aggregates of the evidence-ranker hand scores (05:24:27) =====
+resume_from_6b.sh: line 20: 55524 Killed                  python3 -u hand_scores.py

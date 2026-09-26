@@ -1,0 +1,110 @@
+
+===== 1/13 pair x hand table, first pass (no policy columns) (04:48:28) =====
+loaded 2.540645122528076 strength: False
+chunk 0 tables=50 rows=3750000 cols=260 t=12s
+chunk 1 tables=50 rows=3750000 cols=260 t=22s
+chunk 2 tables=50 rows=3750000 cols=260 t=33s
+chunk 3 tables=50 rows=3750000 cols=260 t=42s
+chunk 4 tables=50 rows=3750000 cols=260 t=52s
+chunk 5 tables=50 rows=3750000 cols=260 t=62s
+chunk 6 tables=50 rows=3750000 cols=260 t=72s
+chunk 7 tables=50 rows=3750000 cols=260 t=82s
+done 82.40021991729736
+
+===== 2/13 hand strength at the final board, and per street (treys, multiprocess) (04:49:51) =====
+evaluating 6392484 seats 2s
+(12000000, 6) 0.467293 16s
+street 3: 6392484 seats 8s
+street 4: 3850338 seats 13s
+street 5: 2531148 seats 18s
+strength done (12773970, 6) 18s
+
+===== 3/13 counterfactual action policy -> per-action surprise (04:50:26) =====
+action table 18609028 19s
+hands excluded from the baseline fit: 121860 19s
+policy model street=0: n=2702465 holdout logloss=0.5131 acc=0.7873
+policy model street=3: n=581187 holdout logloss=0.3681 acc=0.8370
+policy model street=4: n=329603 holdout logloss=0.4336 acc=0.8086
+policy model street=5: n=186745 holdout logloss=0.6512 acc=0.7150
+bet-size model: holdout RMSE=0.1022 (std of target 0.2370) -> R2=0.814
+policy done (18609028, 16) 408s
+
+===== 4/13 pair x hand table, second pass (with policy columns) (04:57:16) =====
+policy deviation columns joined
+loaded 3.7239670753479004 strength: True
+chunk 0 tables=50 rows=3750000 cols=260 t=16s
+chunk 1 tables=50 rows=3750000 cols=260 t=31s
+chunk 2 tables=50 rows=3750000 cols=260 t=42s
+chunk 3 tables=50 rows=3750000 cols=260 t=55s
+chunk 4 tables=50 rows=3750000 cols=260 t=69s
+chunk 5 tables=50 rows=3750000 cols=260 t=81s
+chunk 6 tables=50 rows=3750000 cols=260 t=95s
+chunk 7 tables=50 rows=3750000 cols=260 t=108s
+done 107.51996064186096
+
+===== 5/13 pair features: full population (04:59:04) =====
+development tid[0,50) aggregated (19642, 280) 2s
+development tid[50,100) aggregated (19691, 280) 1s
+development tid[100,150) aggregated (19713, 280) 1s
+development tid[150,200) aggregated (19744, 280) 1s
+development tid[200,250) aggregated (19759, 280) 1s
+development tid[250,300) aggregated (19773, 280) 1s
+development tid[300,350) aggregated (19613, 280) 1s
+development tid[350,400) aggregated (19737, 280) 1s
+development (157672, 434)
+evaluation tid[0,50) aggregated (15963, 280) 1s
+evaluation tid[50,100) aggregated (16079, 280) 1s
+evaluation tid[100,150) aggregated (15911, 280) 1s
+evaluation tid[150,200) aggregated (16105, 280) 1s
+evaluation tid[200,250) aggregated (16158, 280) 1s
+evaluation tid[250,300) aggregated (15897, 280) 1s
+evaluation tid[300,350) aggregated (15961, 280) 2s
+evaluation tid[350,400) aggregated (15976, 280) 1s
+evaluation (128050, 434)
+
+===== 5/13 pair features: evaluation-like subsamples (04:59:26) =====
+development tid[0,50) aggregated (16943, 280) 1s
+development tid[50,100) aggregated (17170, 280) 1s
+development tid[100,150) aggregated (17128, 280) 1s
+development tid[150,200) aggregated (17170, 280) 1s
+development tid[200,250) aggregated (17105, 280) 1s
+development tid[250,300) aggregated (17212, 280) 1s
+development tid[300,350) aggregated (17000, 280) 1s
+development tid[350,400) aggregated (17135, 280) 1s
+development (136863, 434)
+development tid[0,50) aggregated (14023, 280) 1s
+development tid[50,100) aggregated (14192, 280) 1s
+development tid[100,150) aggregated (14093, 280) 1s
+development tid[150,200) aggregated (14238, 280) 1s
+development tid[200,250) aggregated (14125, 280) 1s
+development tid[250,300) aggregated (14200, 280) 1s
+development tid[300,350) aggregated (14110, 280) 1s
+development tid[350,400) aggregated (14064, 280) 1s
+development (113045, 434)
+development tid[0,50) aggregated (18425, 280) 1s
+development tid[50,100) aggregated (18543, 280) 1s
+development tid[100,150) aggregated (18581, 280) 1s
+development tid[150,200) aggregated (18567, 280) 1s
+development tid[200,250) aggregated (18605, 280) 1s
+development tid[250,300) aggregated (18670, 280) 1s
+development tid[300,350) aggregated (18447, 280) 1s
+development tid[350,400) aggregated (18572, 280) 1s
+development (148410, 434)
+
+===== 6/13 hand-level PU model (shipped variant) + per-pair aggregates (04:59:53) =====
+dev pairs 173862 0s
+pseudo-positive pairs (unlabelled, pair OOF > 0.30): 167
+train hands 653087 pos hands 63726 train pairs 6027 8s
+Traceback (most recent call last):
+  File "/home/user/project/kaggle/repro_check/src/hand_pu.py", line 228, in <module>
+    main()
+  File "/home/user/project/kaggle/repro_check/src/hand_pu.py", line 170, in main
+    m = make_model().fit(X[a], y[a], sample_weight=w[a]); oof[b] = m.predict_proba(X[b])[:, 1]
+  File "/home/user/project/kaggle/repro_check/src/hand_pu.py", line 78, in make_model
+    return Bag(PARAMS, HPU_SEEDS) if len(HPU_SEEDS) > 1 else make_model()
+  File "/home/user/project/kaggle/repro_check/src/hand_pu.py", line 78, in make_model
+    return Bag(PARAMS, HPU_SEEDS) if len(HPU_SEEDS) > 1 else make_model()
+  File "/home/user/project/kaggle/repro_check/src/hand_pu.py", line 78, in make_model
+    return Bag(PARAMS, HPU_SEEDS) if len(HPU_SEEDS) > 1 else make_model()
+  [Previous line repeated 995 more times]
+RecursionError: maximum recursion depth exceeded while calling a Python object

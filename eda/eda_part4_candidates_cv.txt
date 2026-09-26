@@ -1,0 +1,137 @@
+### player-table structure
+               count  mean  std  min  25%  50%  75%  max
+phase                                                   
+development  12000.0   1.0  0.0  1.0  1.0  1.0  1.0  1.0
+evaluation   12000.0   1.0  0.0  1.0  1.0  1.0  1.0  1.0
+             count  mean  std   min   25%   50%   75%   max
+phase                                                      
+development  400.0  30.0  0.0  30.0  30.0  30.0  30.0  30.0
+evaluation   400.0  30.0  0.0  30.0  30.0  30.0  30.0  30.0
+same table dev vs eval: 1.0
+seats per player:                count      mean       std  min  25%  50%  75%  max
+phase                                                            
+development  12000.0  5.953750  0.215905  4.0  6.0  6.0  6.0  6.0
+evaluation   12000.0  5.785917  0.454535  3.0  6.0  6.0  6.0  6.0
+dev pairs with >=1 shared: 173862
+count    173862.000000
+mean        103.530386
+std          56.039057
+min           1.000000
+25%          62.000000
+50%          95.000000
+75%         136.000000
+max         475.000000
+Name: shared, dtype: float64
+dev pairs with shared>=38: 157672
+dev pairs with shared>=57: 137739
+eval pairs >=1: 172878 eval pairs >=38: 128050 listed eval pairs: 112540
+eval listed among >=38: 0.8788754392815307 ; listed pairs min shared: 38 ; unlisted with >=38: 15510
+unlisted pairs shared distribution >=30: shared
+30    1642
+31    1627
+32    1668
+33    1713
+34    1671
+35    1671
+36    1664
+37    1710
+38     192
+39     197
+40     218
+41     201
+42     205
+43     190
+44     204
+45     206
+46     209
+47     211
+48     228
+49     208
+Name: count, dtype: int64
+labeled dev pairs min shared: 57 ; dev unlabeled with >=57: 135879  -> base rate if all unlabeled negative: 0.0027
+lift by label:           count      mean       std       min       25%       50%       75%       max
+label                                                                                
+-1.0   172002.0  1.433361  0.571484  0.012475  1.035340  1.395614  1.782302  5.812710
+ 0.0     1488.0  1.582055  0.515981  0.540005  1.212191  1.508676  1.867240  4.107881
+ 1.0      372.0  1.608894  0.488510  0.658691  1.249359  1.522377  1.858680  3.221768
+
+### evidence hands position in pair timeline (0=first,1=last):
+count    1817.000000
+mean        0.366806
+std         0.261875
+min         0.000000
+25%         0.146444
+50%         0.320988
+75%         0.560000
+max         0.993377
+Name: rank_frac, dtype: float64
+rank_frac
+(-0.000993, 0.0993]    317
+(0.0993, 0.199]        289
+(0.199, 0.298]         249
+(0.298, 0.397]         223
+(0.397, 0.497]         193
+(0.497, 0.596]         144
+(0.596, 0.695]         146
+(0.695, 0.795]         104
+(0.795, 0.894]          85
+(0.894, 0.993]          67
+Name: count, dtype: int64
+gap to previous shared hand (min), evidence vs not (positive pairs):
+         count        mean         std       min       25%       50%       75%           max
+is_ev                                                                                       
+False  42978.0  144.111910  759.349949  0.311890  1.029448  1.293934  1.671592  16432.710027
+True    1779.0  176.690995  866.638249  0.410206  1.028970  1.300205  1.685337  12867.304945
+shared hands per day by label:          count       mean        std  min  25%   50%   75%    max
+label                                                            
+0      10115.0  17.658922  16.571581  1.0  6.0  13.0  24.0  151.0
+1       2604.0  17.330645  16.236112  1.0  5.0  13.0  24.0  103.0
+days with shared hands per pair:         count      mean       std  min  25%  50%  75%   max
+label                                                      
+0      1488.0  6.797715  1.879009  2.0  6.0  7.0  8.0  13.0
+1       372.0  7.000000  1.858904  3.0  6.0  7.0  8.0  13.0
+
+### LGBM 5-fold CV on seat-level pair features: AUC=0.9040 AP=0.7747
+coordinated_isolation AUC vs negatives: 0.7881
+directed_transfer AUC vs negatives: 0.9560
+soft_play AUC vs negatives: 0.9266
+one_fold         588
+flow_per_hand    454
+both_sd          453
+shared           432
+bwal             431
+both_vpip        430
+gross            374
+span_days        364
+gap              337
+max_t2           299
+max_t            291
+awbl             289
+t_ab             275
+imb              274
+t_ba             267
+pot_bb_mean       42
+dtype: int32
+shared           AUC=0.522
+gross            AUC=0.798
+imb              AUC=0.530
+flow_per_hand    AUC=0.733
+both_sd          AUC=0.856
+one_fold         AUC=0.556
+both_vpip        AUC=0.813
+gap              AUC=0.646
+awbl             AUC=0.698
+bwal             AUC=0.735
+span_days        AUC=0.502
+max_t            AUC=0.716
+max_t2           AUC=0.681
+pot_bb_mean      AUC=0.514
+t_ab             AUC=0.749
+t_ba             AUC=0.720
+family accuracy among positives (seat feats): 0.825
+col_0                  coordinated_isolation  directed_transfer  soft_play
+row_0                                                                     
+coordinated_isolation                     65                 13         14
+directed_transfer                         13                130          5
+soft_play                                 12                  8        112
+done 559.8764266967773

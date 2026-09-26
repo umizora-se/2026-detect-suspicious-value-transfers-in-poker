@@ -1,0 +1,54 @@
+
+===== 7/13 GRU hand-sequence model (GPU) (05:36:11) =====
+seats done 9s
+hand tensors done 2000000 15s
+development index 18000000 20s
+evaluation index 12000000 25s
+tensors on gpu 3s
+train pair-hands 640228 pos 45129 6s
+fold 0 AUC=0.5984 19s
+fold 1 AUC=0.5588 33s
+fold 2 AUC=0.6009 45s
+fold 3 AUC=0.5806 57s
+fold 4 AUC=0.6093 71s
+seq PU OOF AUC=0.5875; evidence=0.570 other-pos=0.251 neg=0.204
+development aggregated (173862, 38) 318s
+evaluation aggregated (172878, 38) 448s
+sub 1 done
+sub 2 done
+sub 3 done
+eval hands scored 12000000 408s
+
+===== 8/13 evidence rankers, first pass (05:51:00) =====
+dev positive pair-hands (45129, 120) evidence rows 1817 2s
+hand ranker OOF AUC=0.9694  MAP@5=0.5444
+   coordinated_isolation: MAP@5=0.4314
+   directed_transfer: MAP@5=0.5506
+   soft_play: MAP@5=0.6162
+pos_frac                  2084.0
+polA_aggr                 1857.0
+pol_passive_vs_partner    1703.0
+polA_passive              1440.0
+hr_gap_abs                1327.0
+stack_min                 1317.0
+winner_hr                 1064.0
+polA_surprise             1054.0
+hu_pot_start               972.0
+polA_call                  970.0
+winner_chen                954.0
+pol_vs_partner             925.0
+pol_vs_other               865.0
+o_n                        802.0
+loser_hr                   779.0
+dtype: float64
+family-specific rankers: MAP@5=0.6302
+   coordinated_isolation: MAP@5=0.5568
+   directed_transfer: MAP@5=0.6339
+   soft_play: MAP@5=0.6770
+ranker extra score features: ['s_pu', 's_pu_coor', 's_pu_dire', 's_pu_soft', 's_seq', 's_seq_coor', 's_seq_dire', 's_seq_soft']
+lambdarank family-specific: MAP@5=0.6437
+two-stage (shortlist 12 + pair-consensus features): MAP@5=0.6559
+done 44.65460658073425
+
+===== 9/13 per-pair aggregates of the evidence-ranker hand scores (05:51:45) =====
+resume_from_7.sh: line 17: 65547 Killed                  python3 -u hand_scores.py
