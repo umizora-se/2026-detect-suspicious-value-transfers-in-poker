@@ -1,6 +1,6 @@
-# 22nd place: From counterfactual policy to pair evidence
+# 19th place: From counterfactual policy to pair evidence
 
-Selected entries: **v47** and **v45**. v47 is the one that counted, finishing **22nd of 371** on the
+Selected entries: **v47** and **v45**. v47 is the one that counted, finishing **19th of 367** on the
 private leaderboard with **0.91199** (public 0.90645). Code and instructions: `REPRODUCE.md` in the
 linked repository.
 
@@ -16,11 +16,11 @@ policy, split by who the deviation is aimed at**.
 
 ## The counterfactual policy
 
-A multiclass LightGBM model estimates P(action | situation, the actor's own cards) over all 18.6 M
-actions, fitted per street, excluding the hands of labelled positive pairs. Inputs are the situation
-as the actor sees it: pot, price, stack, position, prior aggression, Chen score, and the actor's rank
-among the players still live. Post-action quantities are excluded — leaving `amount` in raised
-accuracy from 0.79 to 0.9990 and made the feature useless.
+A multiclass LightGBM model estimates P(action | situation, the actor's own cards). It is fitted per
+street on a random sample of 4 M actions, excluding the hands of labelled positive pairs, and then
+scores all 18.6 M. Inputs are the situation as the actor sees it: pot, price, stack, position, prior
+aggression, Chen score, and the actor's rank among the players still live. Post-action quantities are
+excluded — leaving `amount` in raised accuracy from 0.79 to 0.9990 and made the feature useless.
 
 Each action then carries a surprise, −log P(observed). A single sum of surprise per player is a weak
 feature (AUC 0.87, no ranker gain). Splitting it is what works. For every pair we aggregate the same
@@ -107,17 +107,18 @@ with plausible innocent readings, not findings of guilt.
 
 **1. PD91D4EB58627 — `HCF915E3013CFE9`, `H95B832C81665BD`, `H31ECA94B2242AB`.**
 On `T♥9♣5♠3♠A♣` one member holds `2♦4♠` — a made straight, the best hand — and folds it to the
-partner's 24 bb river shove after calling 10 bb and 25.5 bb; the partner shows `A♦K♦`, one pair.
-Earlier the same member limps `A♠J♠` and folds to the partner's 1.5 bb raise, and folds middle pair
-to a 32 bb bet from `A♥K♠`. *Benign alternative:* a straight completed by the board's low cards is
+partner's 24 bb river shove after betting 10 bb on the flop and calling 25.5 bb on the turn; the
+partner holds `A♦K♦`, one pair.
+Later the same member limps `A♠J♠` and folds to the partner's 1.5 bb raise, and folds top pair to a
+32.5 bb bet from `A♥K♠`. *Benign alternative:* a straight completed by the board's low cards is
 easy to miss, and a river shove is a defensible fold; limping then folding a suited ace is tight but
 ordinary.
 
 **2. P1C5835D46C12 — `H528EAD7CC2E9E1`, `H8005E3439395C5`.** On `A♦4♦Q♣` a member checks and folds
 top pair of aces (`A♠J♠`) to a 6.5 bb bet from `7♥J♥`, which has no pair. In the other hand the same
-member fires 14 bb and 58 bb with `T♥3♣`, king-high at best, into the partner, who calls with pocket
+member fires 14 bb and 58 bb with `T♥3♣`, which never pairs, into the partner, who calls with pocket
 eights; 79.5 bb changes hands. *Benign alternative:* a weak kicker on a coordinated board justifies a
-tight fold, and a failed triple barrel is a normal line.
+tight fold, and a failed two-street bluff is a normal line.
 
 **3. P854279F82514 — `H91340BC94F0DE1`, `H0E76A393BC6CF7`.** On `3♦6♥K♠` a member holds `6♦K♥`, two
 pair, checks and folds to a 3.5 bb bet. On `8♠Q♦3♥` the same member folds top pair (`T♠Q♥`) to an
@@ -126,13 +127,13 @@ continuation bet is common; the two-pair fold is harder to explain, but a single
 
 **4. P074E4EC05254 — `H9ABC3071382233`, `HAFEDB7077CCF85`.** On `5♦4♦7♣8♣4♥` a member holds `T♦6♠`,
 a straight, flat-calls the partner's 6.5 bb turn bet and checks the river behind, never raising. In
-the other hand the same member raises preflop and abandons the flop to the partner's 6 bb bet.
+the other hand the same member raises preflop and abandons the flop to the partner's 5.5 bb bet.
 *Benign alternative:* flat-calling a straight in a four-way pot keeps worse hands in, and checking
 the river is pot control.
 
 **5. P9D260C9DB52B — `H8530B8B85B08DA`, `H765FF1F0D673BB`, `H71C3E2288D4492`.** In a multiway
-three-bet pot a member four-bets to 14 bb with `Q♦T♠` and folds when the partner five-bets to 41 bb;
-the partner goes on to win 193.5 bb. The other two cited hands are small preflop pots in which the
-same member opens and folds, or folds to the partner's open. *Benign alternative:* a light four-bet
-abandoned to a five-bet and a third player's six-bet is standard, and the remaining hands are
-unremarkable folds.
+three-bet pot a member four-bets to 14 bb with `Q♦T♠` and folds after the partner five-bets to 41 bb
+and a third player six-bets; the partner goes on to win 193.5 bb. The other two cited hands are
+small preflop pots in which the same member opens and folds, or folds to the partner's open. *Benign
+alternative:* a light four-bet abandoned to a five-bet and a third player's six-bet is standard, and
+the remaining hands are unremarkable folds.

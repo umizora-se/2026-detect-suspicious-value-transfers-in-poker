@@ -1,7 +1,7 @@
 # Reproducing the selected submission
 
 This repository contains the full pipeline for the selected submission **v47**
-(`work/submission_v47.csv`, private **0.91199** — 22nd of 371 — public 0.90645) of the Kaggle competition
+(`work/submission_v47.csv`, private **0.91199** — 19th of 367 — public 0.90645) of the Kaggle competition
 *Detect Suspicious Value Transfers in Poker*.
 
 ```

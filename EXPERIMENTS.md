@@ -4,7 +4,7 @@ Every change that was measured, including the ones that were rejected — which 
 is the English record of a working log kept in Japanese during the competition; it is the evidence
 behind the "What did not work" section of [WRITEUP.md](WRITEUP.md).
 
-**The final result is private 0.91199 — v47, 22nd of 371 teams.** That is the number the
+**The final result is private 0.91199 — v47, 19th of 367 teams.** That is the number the
 competition was decided on. The table below tracks the public leaderboard instead, because the
 public score is what was visible while the decisions were being made; every score in this document
 is public unless it says otherwise. The metric is
@@ -95,7 +95,7 @@ development measurement could pre-judge a +0.001 leaderboard change.
 | v44 | Family labels extended to the top-2500 | 0.9789 | 0.90593 (no change) |
 | v45 | + the other_coordination rule (13 pairs) | — | 0.90598 — **second final pick**, private 0.91124 |
 | v46 | Evidence seed averaging increased (stage 1 × 6, stage 2 × 3, ET × 6) | MAP@5 0.6899 (same) | 0.90517 |
-| **v47** | v45's recipe with a different evidence seed set (stage 1 = 11/99/3, stage 2 = 7) | — | **0.90645** — **selected; private 0.91199, 22nd of 371** |
+| **v47** | v45's recipe with a different evidence seed set (stage 1 = 11/99/3, stage 2 = 7) | — | **0.90645** — **selected; private 0.91199, 19th of 367** |
 | v48 | Borda aggregation of v45/v46/v47's evidence lists | — | 0.90579 (≈ their mean) |
 | v49 | Risk from a single model, no v30 average | — | 0.90561 |
 | v50 | Evidence from the family-agnostic general ranker only | dev 0.62–0.63 | 0.89746 → E_general = 0.594 |

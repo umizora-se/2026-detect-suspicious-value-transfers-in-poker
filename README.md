@@ -7,12 +7,13 @@ hands as evidence).
 
 | selected entry | private (decides the rank) | public |
 |---|---|---|
-| `work/submission_v47.csv` **← counted, 22nd of 371** | **0.91199** | 0.90645 |
+| `work/submission_v47.csv` **← counted, 19th of 367** | **0.91199** | 0.90645 |
 | `submission_v45.csv` (second pick, not shipped; sha256 in `REPRODUCE.md`) | 0.91124 | 0.90598 |
 | clean-room rebuild of v47 | 0.91302 | 0.90573 |
 
-Metric: `0.70 · PairAP + 0.20 · EvidenceMAP@5 + 0.10 · BehaviorMAP`. **Final result: 22nd on the
-private leaderboard** with `submission_v47.csv` (0.91199); 25th of 371 teams on the public leaderboard.
+Metric: `0.70 · PairAP + 0.20 · EvidenceMAP@5 + 0.10 · BehaviorMAP`. **Final result: 19th of 367 on
+the private leaderboard** with `submission_v47.csv` (0.91199). When the competition closed, before the
+standings were finalized, it was 22nd of 371 on the private and 25th on the public leaderboard.
 
 ## Start here
 
@@ -25,8 +26,9 @@ private leaderboard** with `submission_v47.csv` (0.91199); 25th of 371 teams on 
 
 ## The short version
 
-The signal that mattered is not chip flow. A multiclass model estimates `P(action | situation, the
-actor's own cards)` over all 18.6 M actions; every action then carries a surprise, `−log P(observed)`.
+The signal that mattered is not chip flow. A multiclass model, fitted on a 4 M-action sample,
+estimates `P(action | situation, the actor's own cards)` for all 18.6 M actions; every action then
+carries a surprise, `−log P(observed)`.
 Summed per player this is weak. **Split by who the deviation is aimed at** — facing the partner
 versus facing everyone else, and decisions taken while the partner is merely still live in the pot —
 it was worth +0.036 on the leaderboard, about three quarters of everything gained.
