@@ -11,7 +11,7 @@ hands that justify the call. The pair models and the evidence rankers share a co
 row per (pair, shared hand), 314 columns — but they are trained separately, so risk and behaviour can
 stay fixed while the ordering of the supporting hands changes.
 
-The signal that moved the score most is not chip flow. It is **deviation from a counterfactual
+The signal at the centre of the solution is not chip flow. It is **deviation from a counterfactual
 policy, split by who the deviation is aimed at**.
 
 ## The counterfactual policy
@@ -28,7 +28,9 @@ deviations three ways: decisions taken **facing the partner's** aggression, deci
 **everyone else**, and their difference; then decisions taken while the partner is merely **still
 live** in the pot, which catches check-downs, limps and multiway avoidance that the facing-split
 misses. On the leaderboard the partner-versus-others contrast was worth +0.0295 and the
-partner-alive context a further +0.0063 — together about three quarters of everything we gained.
+partner-alive context a further +0.0063 — together about four fifths of the climb from 0.862 to 0.906.
+The largest single step, +0.070, came earlier, from within-hand sequence features and 7-card hand
+evaluation.
 
 ## Pair risk
 

@@ -31,7 +31,8 @@ estimates `P(action | situation, the actor's own cards)` for all 18.6 M actions;
 carries a surprise, `−log P(observed)`.
 Summed per player this is weak. **Split by who the deviation is aimed at** — facing the partner
 versus facing everyone else, and decisions taken while the partner is merely still live in the pot —
-it was worth +0.036 on the leaderboard, about three quarters of everything gained.
+it was worth +0.036 on the leaderboard, about four fifths of the climb from 0.862 to 0.906. (The
+largest single step, +0.070, came earlier, from within-hand sequence features and hand evaluation.)
 
 Evidence retrieval is a separate problem: 96% of planted hands are already in the model's top 12, so
 the loss is ordering, not detection. A second-stage re-ranker scores each candidate by its
